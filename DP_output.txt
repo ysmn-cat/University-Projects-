@@ -1,2 +1,0 @@
-Knapsack Results Using DP is:
-0 1 1 1 0 
