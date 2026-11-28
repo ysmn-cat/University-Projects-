@@ -1,0 +1,11 @@
+Sorted Items (by Value/Weight ratio):
+Index	Weight	Value	Ratio
+0	11	23	2.09091
+1	12	24	2
+2	8	15	1.875
+3	7	13	1.85714
+4	9	16	1.77778
+
+Knapsack Results Using Backtracking is:
+Total Profit: 51
+Solution Vector: 1 0 1 1 0 
